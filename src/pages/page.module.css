@@ -1,0 +1,28 @@
+.page {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 40px 24px 72px;
+}
+
+.card {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 32px 28px 28px;
+  border-radius: 20px;
+  background: var(--color-white);
+  box-shadow: var(--shadow-card);
+}
+
+.card h1,
+.page h1 {
+  margin-bottom: 24px;
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+@media (max-width: 720px) {
+  .card {
+    padding: 24px 18px;
+  }
+}

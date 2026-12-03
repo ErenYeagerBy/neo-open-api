@@ -1,0 +1,17 @@
+.contacts {
+  border-top: 1px solid var(--color-line);
+}
+
+.inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 28px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--color-note);
+}
+
+.inner a {
+  color: var(--color-accent);
+}

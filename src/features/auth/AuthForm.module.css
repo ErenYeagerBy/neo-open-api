@@ -1,0 +1,86 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.group legend {
+  padding: 0;
+  margin-bottom: 4px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.check input {
+  margin-top: 3px;
+  accent-color: var(--color-accent);
+}
+
+.access,
+.apiTypes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.help,
+.apiTitle {
+  color: var(--color-note);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.apiTitle {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.soon {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.info {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #d9dee6;
+  color: var(--color-dark);
+  font-size: 12px;
+  font-weight: 700;
+  flex: none;
+}
+
+.error {
+  color: var(--color-error);
+  font-size: 13px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.links a {
+  text-underline-offset: 3px;
+}
